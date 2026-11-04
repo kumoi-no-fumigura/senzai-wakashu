@@ -24,7 +24,6 @@
   }
  ],
  "status": "校正中（NDL 全文 OCR からプログラムで一首ずつ切り出し、修正案などで 2 か所を直した。ほかは誤認識を含む）",
- "proofread_at": "2026-10-29",
  "license": {
   "text": "CC0 1.0"
  },
@@ -16761,6 +16760,7 @@
   }
  ],
  "poems": [],
+ "proofread_at": "2026-10-29",
  "catalog": {
   "work_id": "kt-senzai",
   "work": "千載和歌集",
